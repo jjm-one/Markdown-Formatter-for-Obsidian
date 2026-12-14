@@ -56,16 +56,16 @@
   },
   "devDependencies": {
     "@jazzer.js/core": "4.0.0",
-    "@types/node": "26.6.6",
-    "@vitest/coverage-v8": "5.1.1",
+    "@types/node": "26.6.11",
+    "@vitest/coverage-v8": "5.1.2",
     "esbuild": "0.28.2",
     "eslint": "10.15.0",
     "eslint-plugin-obsidianmd": "0.6.0",
     "globals": "17.14.0",
-    "obsidian": "1.14.4",
+    "obsidian": "1.16.0",
     "typescript": "6.0.3",
     "typescript-eslint": "8.73.0",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "overrides": {
     "katex": "0.18.2",
